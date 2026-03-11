@@ -1,0 +1,6 @@
+RÉSULTATS DU PROJET DIABÈTE
+==============================
+Modèle : Régression Logistique | Accuracy : 0.8635
+Modèle : KNN (5 voisins) | Accuracy : 0.8475
+Modèle : Arbre de Décision | Accuracy : 0.7953
+==============================
